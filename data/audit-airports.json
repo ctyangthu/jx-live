@@ -1,24 +1,65 @@
 {
- "checked": "2026-11-21",
+ "checked": "2026-12-12",
  "sources": [
   {
    "title": "桃園機場 即時航班",
-   "flights": 227,
+   "flights": 230,
    "days": [
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22"
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
    ],
    "missing": [],
    "before": [],
    "extra": [],
-   "moved": []
+   "moved": [
+    {
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "JX202",
+     "published": "13:25",
+     "ours": "13:30",
+     "other": "MFM",
+     "other_ours": "MFM"
+    },
+    {
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "dep",
+     "no": "JX101",
+     "published": "22:20",
+     "ours": "21:15",
+     "other": "PRG",
+     "other_ours": "PRG"
+    },
+    {
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "dep",
+     "no": "JX201",
+     "published": "08:50",
+     "ours": "08:45",
+     "other": "MFM",
+     "other_ours": "MFM"
+    },
+    {
+     "day": "2026-12-13",
+     "airport": "TPE",
+     "io": "dep",
+     "no": "JX842",
+     "published": "07:50",
+     "ours": "07:45",
+     "other": "FUK",
+     "other_ours": "FUK"
+    }
+   ]
   },
   {
    "title": "松山機場 當日航班",
    "flights": 0,
    "days": [
-    "2026-11-21"
+    "2026-12-12"
    ],
    "missing": [],
    "before": [],
@@ -38,7 +79,7 @@
    "title": "清泉崗機場 當日航班",
    "flights": 20,
    "days": [
-    "2026-11-21"
+    "2026-12-12"
    ],
    "missing": [],
    "before": [],
@@ -49,7 +90,7 @@
    "title": "高雄機場 當日航班",
    "flights": 0,
    "days": [
-    "2026-11-21"
+    "2026-12-12"
    ],
    "missing": [],
    "before": [],
@@ -58,19 +99,34 @@
   },
   {
    "title": "高雄機場 定期班表（四週）",
-   "flights": 0,
-   "days": [],
+   "flights": 12,
+   "days": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
    "missing": [],
    "before": [],
    "extra": [],
-   "moved": []
+   "moved": [
+    {
+     "day": "2027-01-02",
+     "airport": "KHH",
+     "io": "dep",
+     "no": "JX362",
+     "published": "17:10",
+     "ours": "17:15",
+     "other": "OKA",
+     "other_ours": "OKA"
+    }
+   ]
   },
   {
    "title": "清泉崗機場 定期班表（班號）",
-   "flights": 26,
+   "flights": 24,
    "days": [
-    "2026-11-21",
-    "2026-11-27"
+    "2026-12-12",
+    "2026-12-18"
    ],
    "missing": [],
    "before": [],
