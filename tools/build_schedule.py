@@ -18,6 +18,10 @@ AC_CODE = {"A321neo": "32Q", "A330-900neo": "339", "A350-900": "359", "A350-1000
 AC_PARTNER = {"JX7300": "789", "JX7301": "789"}   # Taoyuan's board shows B787-9 on EY898/899
 RMQ_PAGE = "2027-01-07"
 RMQ_FROM = dt.date(2027, 1, 4)
+# Retimings TDX (snapshot of 11/4) does not know, seen on both Taoyuan's board and the official timetable:
+# (no, o, d) → [(first, last, departure, arrival)]. JX101 left at 22:20 on 12/14 and 12/16 (board); the official
+# pages read on 12/16 show 22:20 → 06:50+1 for 12/14–12/30 and 21:15 again from 1/1.
+RETIMED = {("JX101", "TPE", "PRG"): [("2026-12-14", "2026-12-30", "22:20", "06:50+1")]}
 
 
 def split_time(arr):
@@ -117,6 +121,10 @@ def main():
             if d7 == day + 7 * ONE and (day, no, o, d) not in tdx:
                 tdx[day, no, o, d] = times
                 filled[no, o, d].append(day.isoformat())
+
+    for (day, no, o, d) in tdx:
+        for first, last, dep, arr in RETIMED.get((no, o, d), ()):
+            if first <= day.isoformat() <= last: tdx[day, no, o, d] = (dep, arr)
 
     groups = collections.defaultdict(list)
     for (day, no, o, d), (dep, arr) in tdx.items():
